@@ -4,7 +4,7 @@
 
 <br>
 
-<a href="https://https://nikh-exe-git-main-nikhcodes-projects.vercel.app/#/"><img src="https://img.shields.io/badge/portfolio-0a0405?style=for-the-badge&logo=firefoxbrowser&logoColor=fca5a5"/></a>
+<a href="https://nikh-exe-git-main-nikhcodes-projects.vercel.app/"><img src="https://img.shields.io/badge/portfolio-0a0405?style=for-the-badge&logo=firefoxbrowser&logoColor=fca5a5"/></a>
 <a href="mailto:nikhiel.lingard.dev@gmail.com"><img src="https://img.shields.io/badge/email-0a0405?style=for-the-badge&logo=gmail&logoColor=fca5a5"/></a>
 <a href="https://www.linkedin.com/in/nikhiel-lingard/"><img src="https://img.shields.io/badge/linkedin-0a0405?style=for-the-badge&logo=linkedin&logoColor=fca5a5"/></a>
 
